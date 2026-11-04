@@ -6,8 +6,6 @@ hiNiche learns representations across **spots, cells, and cellular niches** to c
 
 ![Overview of the hiNiche framework](assets/hiNiche-overview.png)
 
-*hiNiche combines hierarchical graph learning with optional reference-guided expression modeling for multi-scale cell typing, clustering, and niche identification.*
-
 [**Installation**](#installation) · [**Tutorial**](#tutorial)
 
 ## Overview
