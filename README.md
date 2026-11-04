@@ -6,8 +6,6 @@ hiNiche learns representations across **spots, cells, and cellular niches** to c
 
 ![Overview of the hiNiche framework](assets/hiNiche-overview.png)
 
-[**Installation**](#installation) · [**Tutorial**](#tutorial)
-
 ## Overview
 
 - **Multi-scale representations:** model spot → cell → niche hierarchies for high-resolution spatial transcriptomics, or cell → niche hierarchies for cell-resolved data.
