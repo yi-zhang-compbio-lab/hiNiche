@@ -46,7 +46,7 @@ Select the **hiNiche** kernel for all remaining notebooks.
 
 ## Tutorial
 
-Detailed step-by-step tutorial and saved example results are available in the [tutorial](https://hiniche-docs.readthedocs.io/en/latest/).
+Detailed step-by-step tutorial and saved example results are available in the [tutorial documents](https://hiniche-docs.readthedocs.io/en/latest/).
 
 ## Inputs and outputs
 
