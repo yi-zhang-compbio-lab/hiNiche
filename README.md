@@ -22,7 +22,7 @@ hiNiche learns representations across **spots, cells, and cellular niches** to c
 
 Run the commands below from the hiNiche project directory. The supplied environment files target **Linux with an NVIDIA GPU**; the main environment specifies **CUDA 13.2**.
 
-### Step 1: StarDist
+### StarDist environment:
 
 For nuclei segmentation in HDST preparation.
 
@@ -34,7 +34,7 @@ python -m ipykernel install --user --name stardist --display-name "StarDist"
 
 Select the **StarDist** kernel for the nuclei segmentation notebook.
 
-### Step 2: hiNiche
+### hiNiche main environment:
 
 For reference preparation, training, and downstream analysis.
 
@@ -46,11 +46,11 @@ python -m ipykernel install --user --name hiNiche --display-name "hiNiche"
 jupyter lab
 ```
 
-Select the **hiNiche** kernel for all remaining notebooks. Launch Jupyter from the project root so local modules can be imported.
+Select the **hiNiche** kernel for all remaining notebooks.
 
 ## Tutorial
 
-For the step-by-step tutorial, please refer to: [https://hiniche-docs.readthedocs.io/en/latest/](https://hiniche-docs.readthedocs.io/en/latest/)
+Detailed step-by-step tutorial and saved example results are available in the [tutorial](https://hiniche-docs.readthedocs.io/en/latest/).
 
 ## Inputs and outputs
 
