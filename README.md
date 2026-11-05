@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hiNiche-logo.png" alt="hiNiche" width="420">
+  <img src="assets/logo.png" alt="hiNiche" width="420">
 </p>
 
 ---
