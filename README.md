@@ -3,10 +3,10 @@
 </p>
 
 ---
-
+## Overview
 hiNiche is a hierarchical contrastive learning framework for multi-scale spatial omics and niche discovery. It learns representations across **spots, cells, and cellular niches**, connecting local molecular signals with tissue organization. hiNiche supports sequencing-based spatial transcriptomics and cell-resolved spatial omics, with workflows for **single-slice analysis** and **joint multi-slice analysis**, and optional reference-guided cell typing.
 
-## Overview
+## Framework
 
 ![Overview of the hiNiche framework](assets/hiNiche-overview.png)
 
