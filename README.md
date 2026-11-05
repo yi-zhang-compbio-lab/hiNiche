@@ -1,12 +1,14 @@
-# hiNiche
+<p align="center">
+  <img src="assets/hiNiche-logo.png" alt="hiNiche" width="420">
+</p>
 
-**Hierarchical contrastive learning for multi-scale spatial omics and niche discovery.**
+---
 
-hiNiche learns representations across **spots, cells, and cellular niches** to connect local molecular signals with tissue organization. It supports sequencing-based spatial transcriptomics and cell-resolved spatial omics, with workflows for both single-slice analysis and joint analysis across multiple slices.
-
-![Overview of the hiNiche framework](assets/hiNiche-overview.png)
+hiNiche is a hierarchical contrastive learning framework for multi-scale spatial omics and niche discovery. It learns representations across **spots, cells, and cellular niches**, connecting local molecular signals with tissue organization. hiNiche supports sequencing-based spatial transcriptomics and cell-resolved spatial omics, with workflows for **single-slice analysis** and **joint multi-slice analysis**, and optional reference-guided cell typing.
 
 ## Overview
+
+![Overview of the hiNiche framework](assets/hiNiche-overview.png)
 
 - **Multi-scale representations:** model spot → cell → niche hierarchies for high-resolution spatial transcriptomics, or cell → niche hierarchies for cell-resolved data.
 - **Hierarchical contrastive learning:** learn from augmented graph views and cell/niche membership relationships.
@@ -18,7 +20,7 @@ hiNiche learns representations across **spots, cells, and cellular niches** to c
 
 Run the commands below from the hiNiche project directory. The supplied environment files target **Linux with an NVIDIA GPU**; the main environment specifies **CUDA 13.2**.
 
-### StarDist environment:
+### Step 1: StarDist
 
 For nuclei segmentation in HDST preparation.
 
@@ -30,7 +32,7 @@ python -m ipykernel install --user --name stardist --display-name "StarDist"
 
 Select the **StarDist** kernel for the nuclei segmentation notebook.
 
-### hiNiche main environment:
+### Step 2: hiNiche
 
 For reference preparation, training, and downstream analysis.
 
@@ -42,11 +44,11 @@ python -m ipykernel install --user --name hiNiche --display-name "hiNiche"
 jupyter lab
 ```
 
-Select the **hiNiche** kernel for all remaining notebooks.
+Select the **hiNiche** kernel for all remaining notebooks. Launch Jupyter from the project root so local modules can be imported.
 
 ## Tutorial
 
-Detailed step-by-step tutorial and saved example results are available in the [tutorial documents](https://hiniche-docs.readthedocs.io/en/latest/).
+For the step-by-step tutorial, please refer to: [https://hiniche-docs.readthedocs.io/en/latest/](https://hiniche-docs.readthedocs.io/en/latest/)
 
 ## Inputs and outputs
 
